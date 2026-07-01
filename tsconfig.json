@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "skipLibCheck": true,
+    "module": "nodenext",
+    "outDir": "dist",
+    "types": ["node", "mocha"],
+    "verbatimModuleSyntax": false,
+    "moduleResolution": "nodenext",
+    "strict": true,              // 开启严格模式，捕获更多潜在错误
+    "noImplicitAny": true,       // 禁止隐式 any 类型
+    "resolveJsonModule": true,   // 允许导入 JSON
+    "esModuleInterop": true,     // 兼容 CommonJS/ES Module
+    "baseUrl": "./",             // 配合 paths 使用
+    "paths": {
+      "@/*": ["src/*"]           // 路径别名映射
+    }
+  },
+  "include": [
+    "./scripts/**/*.ts",
+    "./test/*.ts",
+  ],
+  "files": [
+    "./hardhat.config.ts"
+  ]
+}
